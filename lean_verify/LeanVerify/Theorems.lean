@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pterois_lionfish_spikes_reentrancy_blocked
+#print axioms pterois_lionfish_spikes_underpaid_rejected
+#print axioms pterois_lionfish_spikes_zero_owner_rejected
+#print axioms pterois_lionfish_spikes_mint_preserves_cap
+#print axioms pterois_lionfish_spikes_mint_conserves_supply_diff
+end LeanVerify
